@@ -3,7 +3,7 @@
 # About me 📚
 
 
-| Efficient ML 🪄 | Computer Graphics 📹 | Systems 🖥️ |
+| MLSys 🪄 | Computer Graphics 📹 | Systems 🖥️ |
 
 
 
