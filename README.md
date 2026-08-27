@@ -9,7 +9,7 @@
 
 🧑‍🎓 Undergraduate Student at National Yang Ming Chiao Tung University
 
-I am a first-year undergraduate student majoring in Computer Science at [National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/nycu/en/index).
+I am a second-year undergraduate student majoring in Computer Science at [National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/nycu/en/index).
 
 **Research Assistant (RA)** | [Cognition and Science Learning Laboratory, NYCU](https://esciedu.lab.nycu.edu.tw/hcshe/?lang=en) | Since Jan 2026
 
