@@ -3,7 +3,7 @@
 # About me 📚
 
 
-| MLSys 🪄 | Computer Graphics 📹 | Systems 🖥️ |
+| MLSys 🪄 | Pretraining 🚀 | Systems 🖥️ |
 
 
 
